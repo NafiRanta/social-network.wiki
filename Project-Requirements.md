@@ -65,12 +65,12 @@ The user must be able to specify the privacy of the post:
 * private
 * almost private (only the followers chosen by the creator of the post will be able to see it)
 
-* Public profile:
+**Public profile:**
 - public posts = everyone can see
 - private posts = only me
 - almost private = i choose from list of my followers
 
-* Private profile:
+**Private profile:**
 - public posts = my followers can see
 - private posts = only me
 - almost private = i choose from list of my followers
