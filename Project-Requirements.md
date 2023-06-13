@@ -65,6 +65,11 @@ The user must be able to specify the privacy of the post:
 * private
 * almost private (only the followers chosen by the creator of the post will be able to see it)
 
+**Posts I can see when i log into my home page:**
+- Public posts by: public profile, my followers' profile
+- Private posts by: me only
+- Custom posts by: those who choose me 
+
 **Public profile:**
 - public posts = everyone can see
 - private posts = only me
